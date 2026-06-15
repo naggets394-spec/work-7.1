@@ -1,0 +1,30 @@
+﻿<Window x:Class="Work_7._1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Work_7._1"
+        mc:Ignorable="d"
+        Title="Практическая работа 7.1" Height="450" Width="600" WindowStartupLocation="CenterScreen" Icon="/valenky.ico">
+    <Grid Margin="35, 20" >
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <GradientStop Color="White"/>
+                <GradientStop Color="#FFDAF6FF" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Image Source="/Снимок экрана 2026-06-15 085629.png"/>
+        <Button Grid.Column="1" Width="150" Height="43" VerticalAlignment="Center" HorizontalAlignment="Center" Content="Новая глава" Background="#FF1B6A7D" Foreground="White" BorderBrush="#FF106578" Click="Button_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="#FFB5D8E0"/>
+            </Button.Effect>
+        </Button>
+    </Grid>
+</Window>
