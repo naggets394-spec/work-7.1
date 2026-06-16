@@ -8,6 +8,6 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("valenky.ico")]
+[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("i%20(1).png")]
 
 

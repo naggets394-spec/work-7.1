@@ -110,5 +110,8 @@
   <ItemGroup>
     <Resource Include="valenky.ico" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="i %281%29.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

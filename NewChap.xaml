@@ -21,11 +21,11 @@
             <RowDefinition/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <Image Source="/i.png" Grid.Row="0"/>
+        <Image Source="/i (1).png" Grid.Row="0" Margin="-6,-1,1,0"/>
         <TextBlock Grid.Row="1"
   Name="MyFadingText"
   Margin="20" 
-  Width="400" Height="100" FontSize="28" FontWeight="Bold" Foreground="Maroon" VerticalAlignment="Center">
+  Width="auto" Height="100" FontSize="28" FontWeight="Bold" Foreground="#FF7C7D3A" VerticalAlignment="Center" HorizontalAlignment="Center">
  Не дочитана старая
             <TextBlock.Triggers>
                 <EventTrigger RoutedEvent="TextBlock.Loaded">
